@@ -200,3 +200,10 @@ This project was developed for educational purposes and practical understanding 
 Artificial Intelligence and Data Science
 
 GitHub: https://github.com/SURAJPINJARE1234
+
+## 🚀 Live Demo
+
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://next-word-prediction-sp.streamlit.app)
+
+[Launch Live Application](https://next-word-prediction-sp.streamlit.app)
+
